@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**talaaleppo0-arch/talaaleppo0-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Tala Berro!
 
-Here are some ideas to get you started:
+### Informatics Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Informatics Engineering student at Cordoba Private University in Aleppo, Syria.
+
+I'm interested in Web Development, UI/UX Design, and AI-powered applications.
+
+### About Me
+
+- Currently studying Informatics Engineering
+- Expected graduation: 2027
+- Learning and improving my software development skills
+- Interested in building creative, user-friendly digital experiences
+
+### Technologies I'm Learning
+
+- HTML, CSS, JavaScript
+- Python, Java, C++, PHP
+- Git and GitHub
+
+### Projects
+
+I'm currently organizing and documenting my academic and personal projects.
+
+### Contact
+
+Email: talaaleppo0@gmail.com
